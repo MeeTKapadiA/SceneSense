@@ -1,0 +1,8 @@
+{
+  "name": "SceneSense",
+  "description": "A high-contrast visual assistant for the visually impaired using Gemini Vision.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
